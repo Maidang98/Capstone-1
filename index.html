@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xianxia animation</title>
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"/>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"/>
+    <!-- Animation -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Check Theme -->
+    <script>
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.setAttribute('data-bs-theme', 'dark');
+      }
+    </script>
+    <!-- Css -->
+    <link rel="stylesheet" href="/css/index.css"/>
+  </head>
+
+  <body>
+    <nav
+      class="header navbar navbar-expand-lg navbar-light py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center animate__animated animate__fadeIn" href="index.html">
+          <img src="./Images/mainlogo.png" alt="Logo" height="50" width="50" class="logo-header"/>
+          <span class="fw-bold fs-2">Anime</span>
+      </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto gap-4 d-flex flex-row align-items-center">
+            <li class="nav-item">
+              <a class="nav-link active fw-medium" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-secondary" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-secondary" href="#blogs">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-secondary" href="">Docs</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-secondary text-nowrap" href="#" id="pagesDropdown" data-bs-toggle="dropdown">Pages</a>
+              <ul class="dropdown-menu shadow p-4 text-start">
+                <li>
+                  <a class="dropdown-item py-2" href="">Blog Grid</a></li>
+                <li>
+                  <a class="dropdown-item py-2" href="">Sign In</a></li>
+                <li>
+                  <a class="dropdown-item py-2" href="">Sign Up</a></li>
+                <li>
+                  <a class="dropdown-item py-2" href="">Docs</a></li>
+                <li>
+                  <a class="dropdown-item py-2" href="">Support</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">404</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-secondary" href="">Support</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-4">
+            <a href="#" class="text-secondary fs-5"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <button id="darkModeToggle" class="btn btn-link text-secondary fs-5 p-0 border-0">
+              <i class="fa-regular fa-moon" id="themeIcon"></i>
+            </button>
+            <a href="" class="nav-link text-secondary fw-medium">Sign In</a>
+            <a href="" class="btn btn-custom-peach rounded-pill px-4">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="main-keys hero-section pb-2 overflow-hidden">
+        <div class="container py-5">
+          <div class="row align-items-center">
+            <div class="col-lg-6 mb-5 mb-lg-0">
+              <div class="badge rounded-pill bg-transparent d-flex align-items-center text-body mb-3 p-2 px-3 fs-5">
+                  <i class="fa-solid fa-fire me-2" style="color: #ff4500;"></i>
+                  <p class="m-0 fw-medium fw-medium">Anime - Enter the Immortal Path and Begin Cultivation</p>
+              </div>
+              <h1 class="display-4 fw-bold text-body mb-4" style="font-size: 50px;">
+                Witness legends rise across <br/>endless <span class="highlight-line">Mystical realms</span>
+              </h1>
+              <p class="mb-5 fs-6 fw-normal text-body-tertiary" style="letter-spacing: 0.5px;">
+                Discover xianxia animation where mortals cultivate to immortality, face trials, epic battles, sects, and ancient secrets, exploring vast mysterious realms filled with revenge, friendship, and boundless adventure.</p>
+              <div class="d-flex gap-3">
+                <a href="#" class="btn btn-dark btn-lg rounded-pill px-4 py-2 shadow fs-6 fw-normal animate__animated animate__fadeIn">Get Started</a>
+              </div>
+            </div>
+            <div class="col-lg-6 position-relative hero-right-side">
+                <div class="dashboard-img shadow-lg overflow-hidden border border-white border-5">
+                    <img src="/Images/img66.jpg" class="img-fluid" alt="">
+                </div>           
+                <i class="fa-solid fa-play decor shape-tri-1"></i>
+                <i class="fa-solid fa-play decor shape-tri-2"></i>
+                <i class="fa-solid fa-diamond decor shape-diam-1"></i>
+                <i class="fa fa-genderless decor shape-circle-1"></i>                
+                <i class="fa-solid fa-circle decor shape-dot-1"></i>
+                <i class="fa-solid fa-star decor shape-star-1"></i>
+                <i class="fa-solid fa-square decor shape-rhombus-1"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <section class="brand-section border-bottom border-top py-4 bg-light">
+      <div class="container">
+          <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-4 align-items-center justify-content-center">
+              
+              <div class="col text-center brand-col">
+                  <img src="./Images/logo99.png" class="brand-img" alt="Logo1">
+              </div>
+              <div class="col text-center brand-col">
+                  <img src="./Images/logo122.png" class="brand-img" alt="Logo2">
+              </div>
+              <div class="col text-center brand-col">
+                  <img src="./Images/logo123.png" class="brand-img" alt="Logo3">
+              </div>
+              <div class="col text-center brand-col">
+                  <img src="./Images/mmanime.png" class="brand-img" alt="Logo4">
+              </div>
+              <div class="col text-center brand-col">
+                  <img src="./Images/logo789.png" class="brand-img" alt="Logo5">
+              </div>
+              <div class="col text-center brand-col">
+                  <img src="./Images/logo333.webp" class="brand-img" alt="Logo6">
+              </div>
+  
+          </div>
+      </div>
+  </section>
+
+  <section id="features" class="features-section py-5">
+    <div class="container text-center">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-7">
+                <span class="badge bg-custom-peach rounded-pill text-body px-4 py-3 mb-3 shadow-sm fs-6 fw-bold">MYTHOLOGY FEATURES</span>
+                <h2 class="fw-bold mb-3 text-body" style="font-size: 50px;">Core Mythology Features</h2>
+                <p class="text-body-tertiary fs-6" style="letter-spacing: 0.5px;">Core mythology features include gods heroes creation myths supernatural beings and epic battles.<br> 
+                  They convey moral lessons symbolic stories and timeless legends shaping beliefs.</p>
+            </div>
+        </div>
+        <div class="row g-5 justify-content-center"> 
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card text-start p-5 h-100">
+                    <div class="icon-box mb-4">
+                      <i class="fa-solid fa-rainbow"></i>
+                    </div>
+                    <h4 class="fw-bold fs-3 mb-3">Greek Mythology</h4>
+                    <p class="text-body-tertiary mb-0 fs-6" style="letter-spacing: 0.5px;">Greek mythology features gods heroes Olympus myths legends fate power and destiny.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card text-start p-5 h-100">
+                    <div class="icon-box mb-4">
+                      <i class="fa-solid fa-paint-brush"></i>
+                    </div>
+                    <h4 class="fw-bold fs-3 mb-3">Chinese Mythology</h4>
+                    <p class="text-body-tertiary mb-0 fs-6" style="letter-spacing: 0.5px;">Chinese mythology features gods immortals dragons legends creation myths spirits magic balance and destiny.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card text-start p-5 h-100">
+                    <div class="icon-box mb-4">
+                      <i class="fa-solid fa-life-ring"></i>
+                    </div>
+                    <h4 class="fw-bold fs-3 mb-3">Japanese Mythology</h4>
+                    <p class="text-body-tertiary mb-0 fs-6" style="letter-spacing: 0.5px;">Japanese mythology features kami spirits legends creation myths yokai rituals nature balance and destiny.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row g-5 justify-content-center mt-1">   
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card text-start p-5 h-100">
+                    <div class="icon-box mb-4">
+                      <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h4 class="fw-bold fs-3 mb-3">Vietnamese Mythology</h4>
+                    <p class="text-body-tertiary mb-0 fs-6" style="letter-spacing: 0.5px;">Vietnamese mythology features dragons fairies legends creation myths heroes spirits folklore culture and destiny.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card text-start p-5 h-100">
+                    <div class="icon-box mb-4">
+                      <i class="fa-solid fa-star-half-alt"></i>
+                    </div>
+                    <h4 class="fw-bold fs-3 mb-3">Korean Mythology</h4>
+                    <p class="text-body-tertiary mb-0 fs-6" style="letter-spacing: 0.5px;">Korean mythology features gods spirits legends creation myths shamanism heroes folklore rituals and destiny.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card text-start p-5 h-100">
+                    <div class="icon-box mb-4">
+                      <i class="fa-solid fa-cloud-rain"></i>
+                    </div>
+                    <h4 class="fw-bold fs-3 mb-3">Hong Kong Mythology</h4>
+                    <p class="text-body-tertiary mb-0 fs-6" style="letter-spacing: 0.5px;">Hong Kong mythology features spirits legends folklore ghosts rituals gods traditions culture and destiny.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="solution-section py-5">
+  <div class="container">
+      <div class="row align-items-center g-5">   
+        <div class="col-lg-6 animate-left">
+          <div class="image-bg-wrapper custom-gradient-1-bg shadow-lg rounded-3">
+              <img src="./Images/sc3.jpg" class="img-fluid rounded-3" alt="" style="width: 100%;">
+          </div>
+      </div>
+          <div class="col-lg-6 ps-lg-5 animate-right">
+              <div class="mb-4">
+                  <span class="badge rounded-pill bg-primary bg-opacity-30 px-4 py-2 me-2 shadow-sm text-light">NEW</span>
+                  <span class="text-uppercase fw-bold text-body small tracking-wider fs-6">Martial Arts Anime</span>
+              </div>  
+              <h2 class="fw-bold mb-3 text-body display-5 lh-sm">Dive into Martial Arts<br> 
+                  <span class="highlight-text">Anime together</span>
+              </h2>
+              <p class="text-body-tertiary mb-5 fs-6" style="letter-spacing: 0.5px;">
+                Martial arts anime features skilled warriors epic battles ancient techniques honor discipline rivalries growth and intense action-packed journeys of strength and spirit.</p>
+              <div class="d-flex align-items-start gap-4 mb-4">
+                  <div class="step-circle rounded-circle border d-flex align-items-center justify-content-center" 
+                  style="width: 45px; height: 45px; font-weight: bold; border-color: #EEEEEE; background: transparent;">01</div>
+                  <div>
+                      <h5 class="fw-bold mb-1 fs-4">Epic Battles and Martial Arts</h5>
+                      <p class="text-body-tertiary mb-3 fs-6">Skilled warriors and intense combat.</p>
+                  </div>
+              </div>
+              <div class="d-flex align-items-start gap-4">
+                <div class="step-circle rounded-circle border d-flex align-items-center justify-content-center" 
+                  style="width: 45px; height: 45px; font-weight: bold; border-color: #EEEEEE; background: transparent;">02</div>
+                  <div>
+                      <h5 class="fw-bold mb-1 fs-4">Growth and Discipline</h5>
+                      <p class="text-body-tertiary mb-3 fs-6">Growth discipline honor and strength through challenges.</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+
+<section class="py-5 overflow-hidden">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 slide-in-left">
+        <span class="text-uppercase fw-bold text-body small tracking-wider fs-6 d-block mb-4">
+          OUR MISSION
+        </span>
+        <h2 class="fw-bold mb-3 text-body display-5 lh-sm">
+          Integration of Classics, <span class="highlight-word">Spectacular Releases.</span>
+        </h2>
+        <p class="text-body-tertiary mb-5 fs-6" style="letter-spacing: 0.5px;">
+          Blending legendary stories with stunning new releases, delivering immersive worlds, powerful characters, and unforgettable adventures for every fan of Chinese animation.        </p>      
+        <a href="#" class="btn-know-more d-flex align-items-center fw-normal fs-5 mb-5 text-decoration-none text-dark">
+            Know More <i class="fa fa-arrow-right ms-2 transition-icon"></i>
+        </a>
+      </div>
+      <div class="col-lg-6 text-center slide-in-right">
+        <div class="custom-gradient-2-bg rounded-4 shadow-sm">
+          <img src="./Images/huaren.jpg" class="img-fluid rounded-3" alt="Huaren Image">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 custom-feature-section" style="position: relative; overflow: visible;">
+  <div class="limited-dot-grid-bg shadow-sm"></div>
+  <div class="container-fluid position-relative px-0" style="z-index: 2;">
+    <div class="row justify-content-center mb-5">
+      <div class="col-12"> 
+        <div class="nav-tabs-wrapper shadow-sm d-flex justify-content-around align-items-center p-3 mb-5 animate-jump mx-auto" style="width: 95%">   
+          <div class="nav-item-custom text-body p-3 cursor-pointer d-flex align-items-center active" data-bs-target="#featureCarousel" data-bs-slide-to="0">
+            <span class="badge-number me-2 rounded-circle border d-inline-flex align-items-center justify-content-center" 
+                  style="width: 40px; height: 40px; font-weight: bold; border-color: #EEEEEE;">01</span>
+            <span class="fw-bold fs-5">Xianxia Theme</span>
+          </div>
+          <div class="nav-item-custom text-body p-3 cursor-pointer d-flex align-items-center" data-bs-target="#featureCarousel" data-bs-slide-to="1">
+            <span class="badge-number me-2 rounded-circle border d-inline-flex align-items-center justify-content-center" 
+                  style="width: 40px; height: 40px; font-weight: bold; border-color: #EEEEEE;">02</span>
+            <span class="fw-bold fs-5">Wuxia Theme</span>
+          </div>
+          <div class="nav-item-custom text-body p-3 cursor-pointer d-flex align-items-center" data-bs-target="#featureCarousel" data-bs-slide-to="2">
+            <span class="badge-number me-2 rounded-circle border d-inline-flex align-items-center justify-content-center" 
+                  style="width: 40px; height: 40px; font-weight: bold; border-color: #EEEEEE;">03</span>
+            <span class="fw-bold fs-5">Palace Intrigue Theme</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="featureCarousel" class="carousel slide" data-bs-ride="false">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row align-items-center animate-jump-delayed">
+            <div class="col-lg-6 ps-lg-5">
+              <h2 class="display-5 fw-bold mb-4 text-body">Ascend Beyond Mortal Limits</h2>
+              <div class="text-body-tertiary fs-6 gap-5" style="letter-spacing: 0.5px;">
+                <p class="my-4">Embark on a cultivation journey where you refine spiritual power, overcome heavenly trials, and gradually transcend mortal limits toward true immortality.</p>
+                <p>Discover vast mystical realms filled with ancient sects, hidden techniques, powerful enemies, and legendary treasures waiting to shape your destiny.</p>
+              </div>
+            </div>
+            <div class="col-lg-6 text-center">
+              <div class="image-frame-yellow rounded-4 p-4 shadow-sm">
+                <img src="./Images/image1119.jpg" class="img-fluid rounded-3" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row align-items-center animate-jump-delayed">
+            <div class="col-lg-6 ps-lg-5">
+              <h2 class="display-5 fw-bold mb-4 text-body">Honor, Blades, and Brotherhood</h2>
+              <div class="text-body-tertiary fs-6 gap-5" style="letter-spacing: 0.5px;">
+                <p class="my-4">Travel across the martial world mastering legendary techniques, building your reputation, and upholding honor while facing dangerous enemies and unpredictable conflicts.</p>
+                <p>Experience intense sword fights, deep brotherhood, and emotional rivalries as you carve your own path through justice, loyalty, and personal ambition.</p>
+              </div>
+            </div>
+            <div class="col-lg-6 text-center">
+              <div class="image-frame-blue rounded-4 p-4 shadow-sm">
+                <img src="./Images/nezhahengaobing.jpg" class="img-fluid rounded-3" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row align-items-center animate-jump-delayed">
+            <div class="col-lg-6 ps-lg-5">
+              <h2 class="display-5 fw-bold mb-4 text-body">Power Within the Royal Court</h2>
+              <div class="text-body-tertiary fs-6 gap-5" style="letter-spacing: 0.5px;">
+                <p class="my-4">Step into the royal court where every decision matters, using intelligence, charm, and strategy to survive among powerful figures and hidden political schemes.</p>
+                <p>Engage in complex relationships, form alliances, and outmaneuver rivals as you rise through a world of elegance, deception, and silent power struggles.</p>
+              </div>
+            </div>
+            <div class="col-lg-6 text-center">
+              <div class="image-frame-brown rounded-4 p-4 shadow-sm">
+                <img src="./Images/demon slayer.jpg" class="img-fluid rounded-3" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>           
+      <div class="carousel-indicators position-relative mt-5 animate-jump-indicators">
+        <button type="button" data-bs-target="#featureCarousel" data-bs-slide-to="0" class="active bg-warning rounded-circle" style="width: 10px; height: 10px;"></button>
+        <button type="button" data-bs-target="#featureCarousel" data-bs-slide-to="1" class="bg-danger rounded-circle" style="width: 10px; height: 10px;"></button>
+        <button type="button" data-bs-target="#featureCarousel" data-bs-slide-to="2" class="bg-success rounded-circle" style="width: 10px; height: 10px;"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="counter-section py-5" style="overflow: visible;">
+  <div class="container-fluid position-relative px-0">     
+      <div class="icon-floating-left d-none d-lg-block" 
+           style="position: absolute; left: 2%; top: -20%; z-index: 10;">
+          <img src="./Images/Zenitsu.webp" alt="Zenitsu" style="width: 280px; filter: drop-shadow(10px 10px 20px rgba(0,0,0,0.1));">
+      </div>
+      <div class="counter-box shadow-sm d-flex flex-column justify-content-center align-items-center mx-auto background-custom" 
+           style="width: 95%; min-height: 550px; position: relative; z-index: 1;"> 
+          
+          <div class="title-hit text-center mb-5 px-3" style="max-width: 850px;">
+              <h2 class="fw-bold mb-3 text-body" style="font-size: clamp(35px, 4vw, 55px);">
+                Top Chinese Animation Hits
+              </h2>
+              <p class="text-body-tertiary mx-auto fs-6" style="max-width: 650px; letter-spacing: 0.5px; line-height: 1.6;">
+                Explore the most popular Chinese animation series captivating audiences worldwide with stunning visuals, epic storytelling, and unforgettable characters.              </p>
+          </div>
+          <div class="statistics-row row g-0 justify-content-center w-100 mx-auto" style="max-width: 1000px;">
+              <div class="col-md-4 text-center">
+                  <h3 class="fw-bold text-body" style="font-size: clamp(30px, 3.5vw, 75px); margin-bottom: 0;">500K+</h3>
+                  <p class="text-body-tertiary fw-bold fs-3 mt-2">Views</p>
+              </div>
+              <div class="col-md-4 text-center">
+                  <h3 class="fw-bold text-body" style="font-size: clamp(30px, 3.5vw, 75px); margin-bottom: 0;">1M+</h3>
+                  <p class="text-body-tertiary fw-bold fs-3 mt-2 text-nowrap">Fans</p>
+              </div>
+              <div class="col-md-4 text-center">
+                  <h3 class="fw-bold text-body" style="font-size: clamp(30px, 3.5vw, 75px); margin-bottom: 0;">865</h3>
+                  <p class="text-body-tertiary fw-bold fs-3 mt-2">Downloads</p>
+              </div>
+          </div>
+      </div>
+      <div class="icon-floating-right d-none d-lg-block" 
+           style="position: absolute; right: 5%; bottom: 5%; z-index: 10;">
+          <img src="./Images/vutru.png" alt="" style="width: 150px;">
+      </div>
+  </div> 
+</section>
+
+<section class="integrations-section py-2 overflow-hidden position-relative">
+  <div class="container text-center position-relative py-5 integration-content-wrapper">        
+      <span class="badge bg-custom-peach rounded-pill text-body px-4 py-3 mb-3 shadow-sm fs-6 fw-bold">INTEGRATIONS</span>        
+      <h2 class="fw-bold mb-3 text-body" style="font-size: 50px;">Powering Your Ultimate<br>Anime Universe Seamlessly</h2>        
+      <p class="text-body-tertiary fs-6 mx-auto mb-2" style="letter-spacing: 0.5px;">
+          Connect effortlessly with your favorite tools to elevate your anime experience. 
+        <br/>Everything is unified in one immersive space, bringing you closer to the worlds and characters you love.        </p> 
+      <div class="integration-icons-stage mt-1 position-relative">            
+          <div class="icon-float icon-slack shadow-sm rounded-4 p-4 bg-white position-absolute">
+              <img src="./Images/slack.png" width="40" alt="Slack">
+          </div>
+          <div class="icon-float icon-discord shadow-sm rounded-4 p-4 bg-white position-absolute">
+              <img src="./Images/discord.png" width="40" alt="Discord">
+          </div>
+          <div class="icon-float icon-trello shadow-sm rounded-4 p-4 bg-white position-absolute">
+              <img src="./Images/trello.webp" width="40" alt="Trello">
+          </div>
+          <div class="icon-float icon-stripe shadow-sm rounded-4 p-4 bg-white position-absolute">
+              <img src="./Images/Stripe.webp" width="40" alt="Stripe">
+          </div>
+          <div class="icon-float icon-skype shadow-sm rounded-4 p-4 bg-white position-absolute">
+              <img src="./Images/Skype.svg" width="40" alt="Skype">
+          </div>
+          <div class="icon-float icon-clickup shadow-sm rounded-4 p-4 bg-white position-absolute">
+              <img src="./Images/clickup.png" width="40" alt="Clickup">
+          </div> 
+          <span class="dot dot-green position-absolute"></span>
+          <span class="dot dot-orange position-absolute"></span>
+          <span class="dot dot-yellow position-absolute"></span>
+          <span class="dot dot-blue position-absolute"></span>
+      </div>
+  </div>
+</section>
+
+<section class="cta-wrap py-5">
+  <div class="container">
+      <div class="cta-box bg-primary-subtle rounded-3 p-5 position-relative overflow-visible">
+          <div class="row align-items-center">
+              <div class="col-lg-5 cta-text">
+                  <h2 class="fw-bold mb-3 text-body" style="font-size: 39px;">Begin Your Cultivation Journey Today</h2>
+                  <p class="text-body-tertiary fs-6" style="letter-spacing: 0.5px;">Step into a world of power, destiny, and endless battles. 
+                    Rise beyond limits, forge your path, and become a legend among immortals.</p>
+              </div>
+              <div class="col-lg-4 text-center position-relative">
+                  <div class="beauty-girl d-none d-lg-block">
+                      <img src="./Images/xianfei.png" alt="" width="180">
+                  </div>
+              </div>
+              <div class="col-lg-3 text-lg-end">
+                  <a href="#" class="cta-button btn btn-dark rounded-pill px-4 py-3 fw-bold shadow-sm">
+                    Start Your Journey<i class="fa fa-arrow-right ms-2 transition-icon"></i>
+                  </a>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+
+<section class="faq-section py-5 position-relative">
+  <div class="container">
+    <div class="row align-items-start">
+      
+      <div class="col-lg-5 mb-5 mb-lg-0 faq-section-left">
+        <span class="text-uppercase fw-bold text-body small tracking-wider fs-6 d-block mb-4">Our Faqs</span>
+        <h2 class="fw-bold mb-3 text-body display-5 lh-sm">
+          Frequently Asked <br>
+          <span class="highlight-faq">Questions</span>
+        </h2>
+        <a href="#" class="btn-know-more d-flex align-items-center fw-normal fs-5 mb-5 text-decoration-none text-dark">
+          Know More <i class="fa fa-arrow-right ms-2 transition-icon"></i>
+        </a>
+      </div>
+      <div class="col-lg-7 faq-section-right">
+        <div class="accordion accordion-flush custom-faq" id="faqExample">
+          
+          <div class="accordion-item shadow-sm border">
+            <h2 class="accordion-header">
+              <button class="accordion-button fw-medium text-dark bg-white fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                How do I start my journey?              
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqExample">
+              <div class="accordion-body text-body-tertiary fs-6 gap-5" style="letter-spacing: 0.5px;">
+                Begin by creating your account and stepping into the world. Choose your path, explore features, and start building your experience from the ground up.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item shadow-sm border">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-medium text-dark bg-white fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                What makes this platform unique?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqExample">
+              <div class="accordion-body text-body-tertiary fs-6 gap-5" style="letter-spacing: 0.5px;">
+                Our platform combines immersive design with powerful features, delivering a seamless and engaging experience inspired by modern anime and fantasy worlds.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item mb-3 shadow-sm border">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-medium text-dark bg-white fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                Can I customize my experience?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqExample">
+              <div class="accordion-body text-body-tertiary fs-6 gap-5" style="letter-spacing: 0.5px;">
+                Yes, you can personalize your journey, explore different styles, and adapt the platform to match your preferences and goals.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonial-section py-5">
+  <div class="container-fluid px-0 text-center">
+      <span class="badge bg-custom-peach rounded-pill text-body px-4 py-3 mb-3 shadow-sm fs-6 fw-bold">TESTIMONIALS</span>
+      <h2 class="fw-bold mb-3 text-body" style="font-size: 50px;">Voices from the Cultivation World</h2>
+      <p class="text-body-tertiary fs-6 mx-auto mb-5" style="letter-spacing: 0.5px; max-width: 650px;">
+        Across realms where immortals rise and destinies collide, these are the words of those who have walked the path of power, trials, and transcendence.
+      </p>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+          <div class="carousel-inner">              
+              <div class="carousel-item active">
+                  <div class="row g-5 px-5">
+                      <div class="col-md-6">
+                          <div class="testimonial-card px-5 py-4 shadow-sm bg-white rounded-2 border-0 text-start position-relative">
+                              <div class="d-flex justify-content-between align-items-center mb-2">
+                                  <div>
+                                      <h5 class="fw-bold mb-2">Xu Yang</h5>
+                                      <p class="text-body-tertiary fs-6 my-3">Sect Leader of Demonic Company</p>
+                                  </div>
+                                  <div class="avatar-3d">
+                                      <img src="./Images/XuYang.jpeg" alt="User">
+                                  </div>
+                              </div>
+                              <hr class="text-body-tertiary opacity-25 my-3">
+                              <p class="text-body-tertiary fs-6 mt-4 mb-2" style="letter-spacing: 0.5px;">
+                                From a mere mortal, I stepped onto the path of cultivation. Through countless tribulations and battles, I forged my destiny and shattered the limits of heaven itself.                              </p>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                        <div class="testimonial-card px-5 py-4 shadow-sm bg-white rounded-2 border-0 text-start position-relative">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div>
+                                    <h5 class="fw-bold mb-2">Chen Ping An</h5>
+                                    <p class="text-body-tertiary fs-6 my-3">Founder of Celestial Sect</p>
+                                </div>
+                                <div class="avatar-3d">
+                                    <img src="./Images/ChenPingAn.jpg" alt="User">
+                                </div>
+                            </div>
+                            <hr class="text-body-tertiary opacity-25 my-3">
+                            <p class="text-body-tertiary fs-6 mt-4 mb-2" style="letter-spacing: 0.5px;">
+                              In a world where strength defines fate, I carved my own legend. Every setback became a stepping stone toward immortality and endless power.                            </p>
+                        </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="carousel-item">
+                  <div class="row g-5 px-5">
+                    <div class="col-md-6">
+                        <div class="testimonial-card px-5 py-4 shadow-sm bg-white rounded-3 border-0 text-start position-relative">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div>
+                                  <h5 class="fw-bold mb-2">Chen Ping An</h5>
+                                    <p class="text-body-tertiary fs-6 my-3">Founder of Celestial Sect</p>
+                                </div>
+                                <div class="avatar-3d">
+                                    <img src="./Images/ChenPingAn.jpg" alt="User">
+                                </div>
+                            </div>
+                            <hr class="text-body-tertiary opacity-25 my-3">
+                            <p class="text-body-tertiary fs-6 mt-4 mb-2" style="letter-spacing: 0.5px;">
+                              In a world where strength defines fate, I carved my own legend. Every setback became a stepping stone toward immortality and endless power.                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="testimonial-card px-5 py-4 shadow-sm bg-white rounded-2 border-0 text-start position-relative">
+                          <div class="d-flex justify-content-between align-items-center mb-2">
+                              <div>
+                                  <h5 class="fw-bold mb-2">Qin Mu</h5>
+                                  <p class="text-body-tertiary fs-6 my-3">Master of the Shadow Blade Sect</p>
+                              </div>
+                              <div class="avatar-3d">
+                                  <img src="./Images/QinMu.jpg" alt="User">
+                              </div>
+                          </div>
+                          <hr class="text-body-tertiary opacity-25 my-3">
+                          <p class="text-body-tertiary fs-6 mt-4 mb-2" style="letter-spacing: 0.5px;">
+                            I walked through darkness where even light dared not follow. In silence, I honed my blade—until a single strike could decide life, death, and destiny.                          </p>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="carousel-item">
+                <div class="row g-5 px-5">
+                  <div class="col-md-6">
+                      <div class="testimonial-card px-5 py-4 shadow-sm bg-white rounded-2 border-0 text-start position-relative">
+                          <div class="d-flex justify-content-between align-items-center mb-2">
+                              <div>
+                                <h5 class="fw-bold mb-2">Qin Mu</h5>
+                                  <p class="text-body-tertiary fs-6 my-3">Master of the Shadow Blade Sect</p>
+                              </div>
+                              <div class="avatar-3d">
+                                  <img src="./Images/QinMu.jpg" alt="User">
+                              </div>
+                          </div>
+                          <hr class="text-body-tertiary opacity-25 my-3">
+                          <p class="text-body-tertiary fs-6 mt-4 mb-2" style="letter-spacing: 0.5px;">
+                            I walked through darkness where even light dared not follow. In silence, I honed my blade—until a single strike could decide life, death, and destiny.                          </p>
+                      </div>
+                  </div>
+                  <div class="col-md-6">
+                      <div class="testimonial-card px-5 py-4 shadow-sm bg-white rounded-2 border-0 text-start position-relative">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <div>
+                              <h5 class="fw-bold mb-2">Xu Yang</h5>
+                                      <p class="text-body-tertiary fs-6 my-3">Sect Leader of Demonic Company</p>
+                                  </div>
+                                  <div class="avatar-3d">
+                                      <img src="./Images/XuYang.jpeg" alt="User">
+                                  </div>
+                              </div>
+                              <hr class="text-body-tertiary opacity-25 my-3">
+                              <p class="text-body-tertiary fs-6 mt-4 mb-2" style="letter-spacing: 0.5px;">
+                                From a mere mortal, I stepped onto the path of cultivation. Through countless tribulations and battles, I forged my destiny and shattered the limits of heaven itself.                              </p>
+                          </div>
+                  </div>
+                </div>
+            </div>
+          </div>
+          <div class="carousel-indicators position-relative mt-5">
+              <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active bg-primary"></button>
+              <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" class="bg-primary"></button>
+              <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" class="bg-primary"></button>
+          </div>
+      </div>
+  </div>
+</section>
+
+<section class="pricing-section py-5 animate-jump position-relative overflow-hidden"> 
+  <div class="pricing-bg-layer"></div>
+  <div class="container text-center mb-5 position-relative" style="z-index: 10;">
+    <span class="badge bg-custom-peach rounded-pill text-body px-4 py-3 mb-3 shadow-sm fs-6 fw-bold">
+      PLANS & MEMBERSHIP
+    </span>   
+    <h2 class="fw-bold mb-3 text-body" style="font-size: 50px;">Choose Your Anime Journey</h2>   
+    <p class="text-body-tertiary fs-6 mx-auto" style="letter-spacing: 0.5px; max-width: 650px;">
+      Unlock premium access to the world of top Chinese animations, from legendary classics to the latest blockbuster releases across multiple genres.    </p>
+  </div>
+  <div class="container px-lg-5 position-relative" style="z-index: 10;">
+    <div class="row g-5 justify-content-center">     
+      
+      <div class="col-lg-4">
+        <div class="pricing-card h-100 p-5 shadow-sm rounded-2 border-0 position-relative bg-white">
+          <h3 class="fw-bold text-body mb-4" style="font-size: 50px">$ 100<small class="fs-5 text-body-tertiary">/month</small></h3>
+          <h5 class="fw-bold mb-4 fs-4">Cultivator Pack</h5>
+          <p class="text-body-tertiary mb-5 fs-6" style="letter-spacing: 0.5px;">Perfect for beginners stepping into the world of anime streaming.</p>
+          <hr class="straight-line mb-5"/>
+          <ul class="list-unstyled text-start mb-5">
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">Trending anime access</li>
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">Limited downloads</li>
+            <li class="mb-4 text-body opacity-25" style="letter-spacing: 0.5px;">Early access to select episodes</li>
+            <li class="mb-5 text-body opacity-25" style="letter-spacing: 0.5px;">Basic support</li>
+          </ul>
+          <a href="#" class="btn-know-more d-flex align-items-center fw-bold fs-5 mb-4 text-decoration-none">
+            Start Your Journey <i class="fa fa-arrow-right ms-2 transition-icon"></i>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="pricing-card h-100 p-5 shadow-sm rounded-2 border-0 position-relative bg-white">
+          <div class="popular-tag text-uppercase fw-bold text-white px-3 py-2">Popular</div>          
+          
+          <h3 class="fw-bold text-body mb-4" style="font-size: 50px">$ 200<small class="fs-5 text-body-tertiary">/month</small></h3>
+          <h5 class="fw-bold mb-4 fs-4">Immortal Pack</h5>
+          <p class="text-body-tertiary mb-5 fs-6" style="letter-spacing: 0.5px;">Best choice for fans seeking full access and exclusives.</p>
+          <hr class="straight-line mb-5"/>
+          <ul class="list-unstyled text-start mb-5">
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">Full anime library access</li>
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">Unlimited HD & 4K streaming</li>
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">Early access to new releases</li>
+            <li class="mb-5 text-body opacity-25" style="letter-spacing: 0.5px;">Priority support & exclusives</li>
+          </ul>
+          <a href="#" class="btn-know-more d-flex align-items-center fw-bold fs-5 mb-4 text-decoration-none text-custom-peach">
+            Get the Plan <i class="fa fa-arrow-right ms-2 transition-icon"></i>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="pricing-card h-100 p-5 shadow-sm rounded-2 border-0 position-relative bg-white">
+          <h3 class="fw-bold text-body mb-4" style="font-size: 50px">$ 300<small class="fs-5 text-body-tertiary">/month</small></h3>
+          <h5 class="fw-bold mb-4 fs-4">Legendary Pack</h5>
+          <p class="text-body-tertiary mb-5 fs-6" style="letter-spacing: 0.5px;">For true fans who want the ultimate anime experience.</p>
+          <hr class="straight-line mb-5"/>
+          <ul class="list-unstyled text-start mb-5">
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">Premium library access</li>
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">4K streaming</li>
+            <li class="mb-4 text-body" style="letter-spacing: 0.5px;">VIP early releases</li>
+            <li class="mb-5 text-body" style="letter-spacing: 0.5px;">VIP support & recommendations</li>
+          </ul>
+          <a href="#" class="btn-know-more d-flex align-items-center fw-bold fs-5 mb-4 text-decoration-none text-custom-peach">
+            Get the Plan <i class="fa fa-arrow-right ms-2 transition-icon"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-wrapper">
+  <div class="dot-background"></div>
+  <div class="container py-5">
+      <div class="row g-lg-5 align-items-stretch"> <div class="col-lg-8">
+              <div class="contact-form-card h-100">
+                  <h2 class="contact-title fw-bold mb-5 text-body" style="font-size: 50px;">Send a message</h2>                 
+                  <form class="mt-4">
+                      <div class="row g-4">
+                          <div class="col-md-6">
+                              <input type="text" class="custom-input" placeholder="Full name">
+                          </div>
+                          <div class="col-md-6">
+                              <input type="email" class="custom-input" placeholder="Email address">
+                          </div>
+                          <div class="col-md-6">
+                              <input type="text" class="custom-input" placeholder="Subject">
+                          </div>
+                          <div class="col-md-6">
+                              <input type="text" class="custom-input" placeholder="Phone number">
+                          </div>
+                          <div class="col-12 mt-5">
+                              <textarea class="custom-input" rows="3" placeholder="Message"></textarea>
+                          </div>           
+                          <div class="col-12 mt-5">
+                              <div class="d-flex align-items-center justify-content-between flex-nowrap">
+                                  <div class="form-check custom-check mb-0">
+                                      <input class="form-check-input" type="checkbox" id="checkTerms">
+                                      <label class="form-check-label text-body-tertiary fs-6 mx-auto" style="letter-spacing: 0.5px;" for="checkTerms">
+                                          By clicking Checkbox, you agree to use our "Form" terms And consent cookie usage in browser.
+                                      </label>
+                                  </div>
+                                  <button type="submit" class="btn-dark-pill flex-shrink-0 ms-4">
+                                      Send Message <span class="ms-2">→</span>
+                                  </button>
+                              </div>
+                          </div>
+                      </div>
+                  </form>
+              </div>
+          </div>
+          <div class="col-lg-4 ps-lg-5">
+              <div class="contact-info-side h-100 d-flex flex-column justify-content-start pt-2 ">
+                  <h2 class="info-header fw-bold mb-4 mt-5 text-body" style="font-size: 50px;">Find us</h2>                 
+                  <div class="info-item fs-4 fw-medium mb-4 mt-2">
+                      <label>Our Location</label>
+                      <address class="text-body-tertiary fs-6 mx-auto" style="letter-spacing: 0.5px;">188 Phaya Thai, Spring Tower<br>Ratchathewi, Bangkok, Thailand</address>
+                  </div>
+                  <div class="info-item fs-4 fs-4 fw-medium mb-4 mt-2">
+                      <label>Email Address</label>
+                      <p class="text-body-tertiary fs-6 mx-auto" style="letter-spacing: 0.5px;">Maidang981002@gmail.com</p>
+                  </div>
+                  <div class="info-item fs-4 fs-4 fw-medium mb-4 mt-2">
+                      <label>Phone Number</label>
+                      <p class="text-body-tertiary fs-6 mx-auto" style="letter-spacing: 0.5px;">+066 935 245 582</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+
+<section class="news-section py-5" id="blogs">
+  <div class="container text-center-pre">
+      <span class="badge bg-custom-peach rounded-pill text-body px-4 py-3 mb-3 shadow-sm fs-6 fw-bold">NEWS & BLOGS</span>
+      <h2 class="fw-bold mb-3 text-body" style="font-size: 50px;">Trending Anime Picks</h2>
+      <p class="text-body-tertiary fs-6 mb-5" style="letter-spacing: 0.5px;">
+        Stay updated with the latest anime taking the world by storm. <br/>
+        From intense battles to emotional storytelling, these top series are redefining modern animation and captivating audiences everywhere.      
+      </p>
+      <div class="row g-4 text-box-delay">
+          <div class="col-lg-4 col-md-6 text-start">
+              <div class="blog-card p-3 h-100">
+                  <div class="blog-img-wrapper mb-3">
+                      <img src="./Images/blog1.jpg" class="img-fluid rounded-3 blog-img" alt="">
+                  </div>
+                  <a href="#" class="blog-title h5 d-block fw-bold text-decoration-none mb-3 fs-4 fw-medium">
+                    Perfect World: Rise of a Legendary Cultivator
+                  </a>
+                  <p class="text-body-tertiary fs-6 mb-5" style="letter-spacing: 0.5px;">
+                    A legendary cultivation journey of Shi Hao, filled with epic battles, ancient powers, and breathtaking fantasy realms.                  </p>
+              </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 text-start">
+              <div class="blog-card p-3 h-100">
+                  <div class="blog-img-wrapper mb-3">
+                      <img src="./Images/blog2.jpg" class="img-fluid rounded-3 blog-img" alt="">
+                  </div>
+                  <a href="#" class="blog-title h5 d-block fw-bold text-decoration-none mb-3 fs-4 fw-medium">
+                    Yun Wang Shu: Revenge of a Fallen Genius
+                  </a>
+                  <p class="text-body-tertiary fs-6 mb-5" style="letter-spacing: 0.5px;">
+                    After losing everything to betrayal, Yun Wang Shu returns stronger, walking a path of revenge, power, and unyielding determination.                  </p>
+              </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 text-start">
+              <div class="blog-card p-3 h-100">
+                  <div class="blog-img-wrapper mb-3">
+                      <img src="./Images/blog3.webp" class="img-fluid rounded-3 blog-img" alt="">
+                  </div>
+                  <a href="#" class="blog-title h5 d-block fw-bold text-decoration-none mb-3 fs-4 fw-medium">
+                    Ciri – Child of Destiny
+                  </a>
+                  <p class="text-body-tertiary fs-6 mb-5" style="letter-spacing: 0.5px;">
+                    Born with ancient power in her blood, Ciri walks a dangerous path between worlds. Trained by witchers and guided by fate, she must survive a brutal realm while uncovering the true extent of her destiny.                  </p>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+      <div class="row gy-5 justify-content-between">         
+          <div class="col-lg-3 col-md-12 footer-delay">
+              <div class="footer-brand mb-3 d-flex align-items-center">
+                  <img src="./Images/mainlogo.png" alt="Logo" style="height: 40px; width: auto;" class="footer-logo me-2">
+                  <span class="brand-text fw-bold fs-2 text-body">Anime</span>
+              </div>
+              <p class="footer-desc text-body-tertiary fs-6 mb-4" style="letter-spacing: 0.5px;">
+                Anime tells stories of adventure, friendship, and destiny.
+              </p>            
+              <div class="footer-contact mt-4">
+                  <span class="contact-label mb-2 d-block text-body-tertiary fw-bold" style="letter-spacing: 5px; font-size: 15px;">CONTACT</span>
+                  <a href="mailto:hello@anime.com" class="contact-email text-decoration-none text-body fs-4 fw-bold">Hello@anime.com</a>
+              </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title fw-medium text-body mt-2 mb-4 fs-4">Quick Links</h5>
+              <ul class="footer-links fs-6 list-unstyled">
+                  <li class="mb-2"><a href="#">Home</a></li>
+                  <li class="mb-2"><a href="#">Product</a></li>
+                  <li class="mb-2"><a href="#">Careers</a></li>
+                  <li class="mb-2"><a href="#">Pricing</a></li>
+              </ul>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title fw-medium text-body mt-2 mb-4 fs-4">Support</h5>
+              <ul class="footer-links fs-6 list-unstyled">
+                  <li class="mb-2"><a href="#">Company</a></li>
+                  <li class="mb-2"><a href="#">Press media</a></li>
+                  <li class="mb-2"><a href="#">Our Blog</a></li>
+                  <li class="mb-2"><a href="#">Contact Us</a></li>
+              </ul>
+          </div>
+          <div class="col-lg-3 col-md-4">
+              <h5 class="footer-title fw-medium text-body mt-2 mb-4 fs-4">Newsletter</h5>
+              <p class="footer-desc text-body-tertiary fs-6 mb-4">Subscribe to receive future updates</p>
+              <form class="newsletter-form position-relative">
+                  <input type="email" placeholder="Email address" class="newsletter-input w-100">
+                  <button type="submit" class="newsletter-btn border-0 bg-transparent">
+                    <i class="fa fa-paper-plane"></i>
+                  </button>
+              </form>
+          </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+          <div class="bottom-links fs-6">
+              <a href="#" class="text-body-tertiary text-decoration-none me-4">English</a>
+              <a href="#" class="text-body-tertiary text-decoration-none me-4">Privacy Policy</a>
+              <a href="#" class="text-body-tertiary text-decoration-none">Support</a>
+          </div>
+          <p class="copyright text-body-tertiary fs-6">© 2026 Anime. All rights reserved</p>
+          <div class="social-icons fs-5">
+              <a href="#" class="text-body-tertiary me-3"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="text-body-tertiary me-3"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-body-tertiary me-3"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="text-body-tertiary"><i class="fab fa-behance"></i></a>
+          </div>
+      </div>
+  </div>
+</footer>
+<div>
+  <a href="#" class="back-to-top text-light fs-5">
+  <i class="fa fa-angle-up"></i>    
+  </a>
+</div>
+
+<!-- JavaScript Title -->
+<script>
+window.addEventListener('scroll', function() {
+  const header = document.querySelector('.header');
+  if (window.scrollY > 10) {
+      header.classList.add('scrolled');
+  } else {
+      header.classList.remove('scrolled');
+  }
+});
+</script>
+
+<!-- JavaScript Active for Section 6 -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    window.addEventListener('scroll', function() {
+      const header = document.querySelector('.header');
+      if (header) {
+        if (window.scrollY > 10) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+      }
+    });
+      const navItems = document.querySelectorAll('.nav-item-custom');
+    
+    navItems.forEach(item => {
+      item.addEventListener('click', function() {
+        navItems.forEach(nav => nav.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+    const myCarousel = document.getElementById('featureCarousel');
+    if (myCarousel) {
+      myCarousel.addEventListener('slide.bs.carousel', function (event) {
+        navItems.forEach(nav => nav.classList.remove('active'));
+        navItems[event.to].classList.add('active');
+      });
+    }
+  });
+</script>
+
+<!-- JavaScript dark-mode -->
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script>
+      const darkModeToggle = document.getElementById('darkModeToggle');
+      const themeIcon = document.getElementById('themeIcon');
+      const htmlElement = document.documentElement;    
+      const updateIcon = (theme) => {
+        if (theme === 'dark') {
+          themeIcon.classList.replace('fa-moon', 'fa-sun');
+          themeIcon.classList.replace('fa-regular', 'fa-solid');
+        } else {
+          themeIcon.classList.replace('fa-sun', 'fa-moon');
+          themeIcon.classList.replace('fa-solid', 'fa-regular');
+        }
+      };   
+      const currentThemeOnLoad = htmlElement.getAttribute('data-bs-theme');
+      if (currentThemeOnLoad === 'dark') {
+          updateIcon('dark');
+      }
+    
+      darkModeToggle.addEventListener('click', () => {
+        const currentTheme = htmlElement.getAttribute('data-bs-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';        
+        htmlElement.setAttribute('data-bs-theme', newTheme);
+        localStorage.setItem('theme', newTheme);
+        updateIcon(newTheme);
+      });
+    </script>
+
+<!-- JavaScript Back to top -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+          const backToTopButton = document.querySelector('.back-to-top');
+  
+          window.addEventListener('scroll', () => {
+              if (window.scrollY > 50) {
+                  backToTopButton.classList.add('active');
+              } else {
+                  backToTopButton.classList.remove('active');
+              }
+          });
+  
+          backToTopButton.addEventListener('click', (e) => {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+      });
+    </script>
+  
+<!-- Bootstrap -->
+    <script 
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" 
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" 
+      crossorigin="anonymous">
+    </script>
+  </body>
+</html>
